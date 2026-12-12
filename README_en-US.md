@@ -1,4 +1,3 @@
-[Uploading README_en-US.md…]()
 # KG_Lite_extract · KuGou Lite (KG Lite) audio extraction
 
 [简体中文](README.md) · [繁體中文](README_zh-TW.md) · [English](README_en-US.md)
@@ -25,7 +24,7 @@ Extract lossless FLAC from KuGou Lite (KG Lite) lock files **already present on 
 
 | Language | File | Notes |
 |---|---|---|
-| Simplified Chinese | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | [`README.md`](README.md) |
+| Simplified Chinese | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | [`README_zh-CN.md`](README_zh-CN.md) |
 | Traditional Chinese | [`KG_Lite_extract_zh-TW.py`](KG_Lite_extract_zh-TW.py) | [`README_zh-TW.md`](README_zh-TW.md) |
 | English | [`KG_Lite_extract_en-US.py`](KG_Lite_extract_en-US.py) | this page |
 
