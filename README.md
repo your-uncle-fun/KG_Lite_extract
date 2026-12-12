@@ -1,27 +1,36 @@
 # KG_Lite_extract · 酷狗概念版音频提取
 
-从**本机**已有的酷狗概念版锁定音频中取出无损 FLAC，并把歌词、封面写进文件标签。
+[简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md) · [English](README_en-US.md)
+
+从**本机**已有的酷狗概念版（KG Lite）锁定音频中取出无损 FLAC，并把歌词、封面写进文件标签。
 
 > ⚠️ **适用客户端：酷狗概念版（KG Lite，`com.kugou.android.lite`）**
-> 标准版与概念版是不同软件，通用性未知。
+> 标准版（酷狗音乐，`com.kugou.android`）是另一个软件，两条产品线的音频算法与签名校验不同，
+> 本工具不处理标准版的文件。
 
-> **本工具不能下载新歌**，只能读取你本机已经存在的有锁文件。密钥来自本机 App 写下的密钥库，故本产品非破解工具。
+> **本工具不能下载新歌**，只能读取你本机已经存在的锁文件。密钥来自本机 App 写下的密钥库，
 > 只对本机播放/下载过的内容有效——这是原理决定的，不是功能限制。
 
 > **仅供安全研究及学习使用** 本工具不提供、不下载、不分享任何音频资源或密钥库，也不联网获取未授权密钥。
+
+> **注意：** 仅对简体中文版做技术词汇准确性保证，其他语言有 AI 翻译部分。
 
 ---
 
 ## 下载
 
-| 语言 | 文件 |
-|---|---|
-| 简体中文 | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) |
+| 语言 | 文件 | 说明 |
+|---|---|---|
+| 简体中文 | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | 本页对应此文件 |
+| 繁体中文 | [`KG_Lite_extract_zh-TW.py`](KG_Lite_extract_zh-TW.py) | [`README_zh-TW.md`](README_zh-TW.md) |
+| English | [`KG_Lite_extract_en-US.py`](KG_Lite_extract_en-US.py) | [`README_en-US.md`](README_en-US.md) |
+
+点进文件后按右上角的 **Download raw file** 下载。
 
 ## 支持的格式
 
 | 格式 | 需要 root | 说明 |
-|---|:---:|---|
+| --- | :---: | --- |
 | `.kgm` / `.kgma` | 否 | 密钥在文件头里 |
 | `.vpr` | 否 | 走同一套载荷解析 |
 | `.kgg` | 是 | 密钥在本机密钥库中，需要 root 读取 |
@@ -35,7 +44,7 @@
 ## 用法
 
 ```bash
-python3 /地址/KG_Lite_extract_zh-CN.py
+python3 KG_Lite_extract_zh-CN.py
 
 # 输出到指定目录（默认 /sdcard/extract-music，不存在会自动新建）
 KUGOU_OUT=/sdcard/out python3 KG_Lite_extract_zh-CN.py
@@ -51,10 +60,10 @@ KUGOU_OUT=/sdcard/out python3 KG_Lite_extract_zh-CN.py
 6. 选择要处理的文件，支持：
 
    | 写法 | 含义 |
-   |---|---|
-   | `1` | 单个 |
+   | --- | --- |
+   | `3` | 单个 |
    | `1-9` | 连续区间 |
-   | `1,3,5` | 多个不连续编号 |
+   | `11,21,24` | 多个不连续编号 |
    | `1-3,7,9-10` | 区间与单号混写 |
    | `all` | 全选 |
 
@@ -71,7 +80,7 @@ KUGOU_OUT=/sdcard/out python3 KG_Lite_extract_zh-CN.py
 提取出的 FLAC 会写入三个歌词标签以兼容不同播放器：
 
 | 标签 | 内容 |
-|---|---|
+| --- | --- |
 | `LYRICS` | 带时间轴（LRC）—— 多数播放器只认这个 |
 | `UNSYNCEDLYRICS` | 纯文本 |
 | `SYNCEDLYRICS` | 带时间轴（LRC） |
@@ -97,10 +106,14 @@ KRC 缓存里可能自带译文（部分歌还有罗马音），但**默认是�
 脚本会在每首歌后面**写明原因**（数据库没复制成功 / 歌名没匹配上 / 没有图片地址 / 下载失败）。
 普通模式下没有 root，封面与专辑信息都读不到，但歌词不受影响。
 
+设备离线（飞行模式、DNS 不可用）时脚本只探测一次网络，本次运行整体跳过封面下载，而不是逐首打印网络错误；
+联网后重跑同一批文件即可补上。
+
 **终端出现彩色转义符之类的乱码**
 终端不支持 ANSI 颜色转义序列。设 `NO_COLOR=1` 或加 `--no-color` 关掉。
 
 **播放器不显示内嵌歌词**
+
 1. 部分播放器不认内置歌词
 2. 有些播放器默认优先在线歌词，去设置里关掉「在线歌词 / 优先网络歌词」
 
@@ -136,4 +149,5 @@ KRC 缓存里可能自带译文（部分歌还有罗马音），但**默认是�
 ## 版本记录
 
 ### v1.0
+
 - 首个对外版本
