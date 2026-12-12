@@ -59,7 +59,7 @@ Flow:
 2. Choose whether to include the lyric translation
 3. Automatic root detection
 4. Scan common music directories (asks first, never scans the whole disk)
-5. List files with colour: **green = extractable, cyan = patchable, red = not processable**
+5. List files with colour: **green = locked: extract + patch, cyan = unlocked: patch, red = not processable**
 6. Select files to process — supported forms:
 
    | Form | Meaning |
