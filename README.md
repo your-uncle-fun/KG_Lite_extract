@@ -45,7 +45,8 @@
 ## 用法
 
 ```bash
-python3 KG_Lite_extract_zh-CN.py
+在已经安装Termux的手机端中输入:
+python3 地址/KG_Lite_extract_zh-CN.py
 
 # 输出到指定目录（默认 /sdcard/extract-music，不存在会自动新建）
 KUGOU_OUT=/sdcard/out python3 KG_Lite_extract_zh-CN.py
