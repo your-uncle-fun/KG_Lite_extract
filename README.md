@@ -22,9 +22,9 @@
 
 | 语言 | 文件 | 说明 |
 |---|---|---|
-| 简体中文 | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | 本页对应此文件 |
-| 繁体中文 | [`KG_Lite_extract_zh-TW.py`](KG_Lite_extract_zh-TW.py) | [`README_zh-TW.md`](README_zh-TW.md) |
-| English | [`KG_Lite_extract_en-US.py`](KG_Lite_extract_en-US.py) | [`README_en-US.md`](README_en-US.md) |
+| 简体中文 | [`KG_Lite_extract_zh-CN.py`][KG_Lite_extract_zh-CN.py](https://github.com/your-uncle-fun/KG_Lite_extract/releases/download/v1.0/KG_Lite_extract_zh-CN.py) | 本页对应此文件 |
+| 繁体中文 | [`KG_Lite_extract_zh-TW.py`][KG_Lite_extract_zh-TW.py](https://github.com/your-uncle-fun/KG_Lite_extract/releases/download/v1.0/KG_Lite_extract_zh-TW.py) | [`README_zh-TW.md`](README_zh-TW.md) |
+| English | [`KG_Lite_extract_en-US.py`][KG_Lite_extract_en-US.py](https://github.com/your-uncle-fun/KG_Lite_extract/releases/download/v1.0/KG_Lite_extract_en-US.py) | [`README_en-US.md`](README_en-US.md) |
 
 点进文件后按右上角的 **Download raw file** 下载。
 
