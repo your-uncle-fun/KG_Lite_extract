@@ -74,8 +74,7 @@ Flow:
 
 ## Output location
 
-- Results extracted from **encrypted files** go to `extract-music` (Android: `/sdcard/extract-music`, created if missing)
-- **Plain FLAC found during the scan** is patched **in place** — it is not moved and not re-extracted
+- Results extracted from **files** go to `extract-music` (Android: `/sdcard/extract-music`, created if missing)
 - The `KUGOU_OUT` environment variable changes the default output directory
 
 ## Lyrics and tags
