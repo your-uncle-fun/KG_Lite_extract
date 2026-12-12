@@ -73,8 +73,7 @@ KUGOU_OUT=/sdcard/out python3 KG_Lite_extract_zh-CN.py
 
 ## 输出位置
 
-- **加密文件**解出的结果统一放进 `extract-music`（安卓 `/sdcard/extract-music`，不存在自动新建）
-- **扫描到的普通 FLAC** 在**原地修补**，不移动、不重新提取
+- **文件**解出的结果统一放进 `extract-music`（安卓 `/sdcard/extract-music`，不存在自动新建）
 - 环境变量 `KUGOU_OUT` 可改默认输出目录
 
 ## 歌词与标签
