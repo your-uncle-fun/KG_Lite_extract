@@ -23,7 +23,7 @@
 | 語言 | 檔案 | 說明 |
 |---|---|---|
 | 繁體中文 | [`KG_Lite_extract_zh-TW.py`](KG_Lite_extract_zh-TW.py) | 本頁對應此檔案 |
-| 簡體中文 | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | [`README_zh-CN.md`](README_zh-CN.md) |
+| 簡體中文 | [`KG_Lite_extract_zh-CN.py`](KG_Lite_extract_zh-CN.py) | [`README_zh-CN.md`](README.md) |
 | English | [`KG_Lite_extract_en-US.py`](KG_Lite_extract_en-US.py) | [`README_en-US.md`](README_en-US.md) |
 
 點進檔案後按右上角的 **Download raw file** 下載。
